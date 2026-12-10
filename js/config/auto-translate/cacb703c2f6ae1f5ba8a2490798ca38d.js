@@ -1,0 +1,1 @@
+window.ATConfig={"hugoLangCodes":["zh-CN"],"hugoLangMap":{"zh-CN":"/posts/other/%E5%B0%8F%E7%88%B1%E9%9F%B3%E7%AE%B1-pro-lx06-%E5%BC%80%E5%90%AFssh/"}};
